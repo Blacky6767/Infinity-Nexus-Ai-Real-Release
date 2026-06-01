@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Nexus AI",
+  "description": "Futuristic premium AI platform featuring Chat, Extreme Coding, Research, Image/Video Studios, Weather, and Games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
